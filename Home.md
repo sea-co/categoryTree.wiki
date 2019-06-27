@@ -1,2 +1,2 @@
 Welcome to the categoryTree wiki!
-![avatar][file:///C:/Users/SeekBean/Pictures/1asd.png]
+![avatar][https://note.youdao.com/web/#/file/recent/note/070DFDE2BAAE4C08B4A72BC560E1041F/]
