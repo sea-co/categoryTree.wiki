@@ -1,2 +1,2 @@
 Welcome to the categoryTree wiki!
-![avatar][https://note.youdao.com/web/#/file/recent/note/070DFDE2BAAE4C08B4A72BC560E1041F/]
+![avatar][https://github.com/sea-co/categoryTree/blob/master/1asd.png]
